@@ -1,0 +1,12 @@
+@import '../../styles/global.css';
+
+/* Fixed transparent header; switches on scroll via JS (optional) */
+.header { position: fixed; top: 0; left: 0; right: 0; z-index: var(--z-header); padding: calc(var(--space-5) * 0.75); background: transparent; transition: background-color var(--dur-medium) var(--ease-smooth), padding var(--dur-medium) var(--ease-smooth), box-shadow var(--dur-medium); }
+.header__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); max-width: 1400px; margin: 0 auto; }
+.header__brand { margin: 0; font-size: 20px; font-weight: 700; color: #0b0b0b; }
+.header__nav { display: flex; gap: var(--space-6); align-items: center; }
+.header__link { color: #0b0b0b; text-decoration: none; font-weight: 600; transition: color var(--dur-fast) var(--ease-smooth), transform var(--dur-fast); }
+.header__link:hover { color: var(--text-muted); transform: translateY(-1px); }
+.header.invert .header__link, .header.invert .header__brand { color: var(--text-light); }
+.header.is-scrolled { background: rgba(12,12,12,0.98); padding: calc(var(--space-3) * 0.8); box-shadow: var(--shadow-sm); }
+.header.is-scrolled .header__link, .header.is-scrolled .header__brand { color: var(--text-light); }

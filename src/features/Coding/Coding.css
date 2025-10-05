@@ -1,0 +1,19 @@
+@import '../../styles/global.css';
+
+/* ---- Main Section Styling ---- */
+.skills-section { padding: 6rem 1.5rem; background-color: #111; color: #e5e7eb; }
+.skills-container { max-width: 1100px; margin: 0 auto; }
+.skills-main-title { font-size: 3rem; font-weight: 700; color: #9ca3af; margin-bottom: 1rem; }
+.skills-subtitle { font-size: 1.5rem; color: #d1d5db; margin-bottom: 4rem; max-width: 600px; }
+
+/* ---- Grid Layout for Skill Cards ---- */
+.skills-grid { display: grid; grid-template-columns: repeat(1, 1fr); gap: 2rem; }
+@media (min-width: 768px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .skills-grid { grid-template-columns: repeat(4, 1fr); } }
+
+/* ---- SkillCard Styling ---- */
+.skill-card { display: flex; flex-direction: column; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid #4b5563; }
+.skill-index { font-size: 0.875rem; color: #6b7280; }
+.skill-title { font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace; font-size: 1.875rem; font-weight: 500; color: #ffffff; }
+.skill-items { font-size: 1.125rem; color: #9ca3af; line-height: 1.7; margin: 0; }
+
